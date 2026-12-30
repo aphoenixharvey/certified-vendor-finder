@@ -1,8 +1,12 @@
+<p align="center">
+  <img src="assets/social-preview.png" width="100%" alt="12 Days of Christmas for Marketers Who Build, day 4: Certified Vendor Finder. A cream ornament with the number 4 hangs from a coral paper-ring garland, with snowflakes on soft navy and the Phoenix Harvey wordmark.">
+</p>
+
 # Certified Vendor Finder
 
-A Google Sheet that pulls public certified-business lists into one place you can search. Use it to find small, women-owned and minority-owned businesses for your next meeting or event.
+<sub>12 Days of Christmas for Marketers Who Build · Day 4 · December 29, 2026</sub>
 
-Day 4 of **12 Days of Christmas for Marketers Who Build**.
+A Google Sheet that pulls public certified-business lists into one place you can search. Use it to find small, women-owned and minority-owned businesses for your next meeting or event.
 
 ## Just want to search?
 
