@@ -10,7 +10,7 @@ A Google Sheet that pulls public certified-business lists into one place you can
 
 ## Just want to search?
 
-[Make your own copy of the sheet](https://docs.google.com/spreadsheets/d/1jrXvf39uaxJoJ_Hk5KUgFQM1o9ysRyPp5URkj7Uoads/copy), then open the **Find a vendor** tab. No code needed.
+[Make your own copy of the sheet](https://docs.google.com/spreadsheets/d/1qxdVGw_Jw6QHZdjvPlhIxwDRh_peAOZ4U1UVVf3VeH8/copy), then open the **Find a vendor** tab. No code needed.
 
 ## Build your own
 
