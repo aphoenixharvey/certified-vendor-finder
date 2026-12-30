@@ -1,12 +1,26 @@
 <p align="center">
-  <img src="assets/social-preview.png" width="100%" alt="12 Days of Christmas for Marketers Who Build, day 4: Certified Vendor Finder. A cream ornament with the number 4 hangs from a coral paper-ring garland, with snowflakes on soft navy and the Phoenix Harvey wordmark.">
+  <img src="assets/social-preview.png" width="100%" alt="12 Days of Christmas, day 4: Certified Vendor Finder. A cream ornament with the number 4 hangs from a coral paper-ring garland, with snowflakes on soft navy and the Phoenix Harvey wordmark.">
 </p>
 
 # Certified Vendor Finder
 
 <sub>12 Days of Christmas for Marketers Who Build · Day 4 · December 29, 2026</sub>
 
-A Google Sheet that pulls public certified-business lists into one place you can search. Use it to find small, women-owned and minority-owned businesses for your next meeting or event.
+## What it does
+
+A simple workflow to find certified small, women-owned, and minority-owned businesses. It is a Google Sheet that pulls public certified-business lists into one place you can search.
+
+## Who it's for
+
+Anyone looking for certified small, minority-owned, women-owned vendors.
+
+## Demo
+
+Search for a service, then filter by designation to narrow your options. The vendors shown are invented.
+
+<p align="center">
+  <img src="assets/demo.gif" width="100%" alt="Day 4 animation of a Google Sheet called Certified Vendor Finder. A search for catering returns five invented vendors; choosing Women-owned from the Designation menu narrows them to three. It ends: Make a copy. Find your next vendor.">
+</p>
 
 ## Just want to search?
 
@@ -44,7 +58,9 @@ Large lists can take a few minutes.
 | Delaware | Shows no certification details, so it does not appear under a designation |
 | New York City | |
 
-## Use your own city or state
+## How to adapt it
+
+Build a version that reflects your community or region by adding your city or state's public data source to the script.
 
 Edit the `SOURCES` list near the top of the code. Swap in the name and data address for your list:
 
